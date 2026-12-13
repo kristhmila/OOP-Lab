@@ -1,0 +1,12 @@
+#ifndef INTERACTRESULT_H
+#define INTERACTRESULT_H
+
+enum class InteractResult{
+	NONE,
+	ATTACKED,
+	HEALED,
+	NOT_ENOUGH_ENERGY,
+	MOVE_BLOCKED
+};
+
+#endif

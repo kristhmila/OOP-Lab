@@ -1,0 +1,12 @@
+#ifndef ABILITYRESULT_H
+#define ABILITYRESULT_H
+
+enum class AbilityResult{ 
+	USED, 
+	NO_SUCH_ABILITY, 
+	BLOCKED,
+	NOT_ENOUGH_ENERGY,
+	INVALID_CELL 
+};
+
+#endif
