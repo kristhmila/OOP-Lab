@@ -1,0 +1,12 @@
+#ifndef GAMEEVENT_H
+#define GAMEEVENT_H
+
+enum class GameEvent{
+	GAME_SAVED,
+	SAVE_FAILED,
+	GAME_LOADED,
+	LOAD_FAILED,
+	LEVEL_ERROR
+};
+
+#endif

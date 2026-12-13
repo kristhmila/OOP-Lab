@@ -1,0 +1,21 @@
+#ifndef COMMAND_H
+#define COMMAND_H
+
+enum class Command{
+	MOVE_UP,
+	MOVE_DOWN,
+	MOVE_LEFT,
+	MOVE_RIGHT,
+	END_TURN,
+	ABILITY_1,
+	ABILITY_2,
+	ABILITY_3,
+	ABILITY_4,
+	SWITCH_VIEW,
+	SAVE,
+	LOAD,
+	MENU,
+	NONE
+};
+
+#endif
